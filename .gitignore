@@ -20,3 +20,7 @@ app/
 
 .DS_Store
 .laz
+
+# Working folders kept off GitHub
+05.tasks/
+tasks/
