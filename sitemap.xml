@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/index.html</loc>
+    <lastmod>2026-04-23T10:15:44.248Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/01-point-cloud/index.html</loc>
+    <lastmod>2026-04-23T10:15:44.198Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/02-stem-detect/index.html</loc>
+    <lastmod>2026-04-23T10:15:44.199Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/03-canopy-height/index.html</loc>
+    <lastmod>2026-04-23T10:15:44.199Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/04-biomass-model/index.html</loc>
+    <lastmod>2026-04-23T21:51:37.790Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/resources/index.html</loc>
+    <lastmod>2026-04-22T22:54:26.394Z</lastmod>
+  </url>
+  <url>
+    <loc>https://seamusrobertmurphy.github.io/lidar-forestry/references/index.html</loc>
+    <lastmod>2026-04-23T00:05:42.506Z</lastmod>
+  </url>
+</urlset>
