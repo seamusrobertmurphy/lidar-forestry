@@ -1,6 +1,6 @@
 # lidar-forestry
 
-A Quarto book documenting an end-to-end airborne LiDAR workflow for forest inventory: raw point cloud to aboveground biomass, with validation against field measurements. Rendered at <https://seamusrobertmurphy.quarto.pub/lidar-forestry/>.
+A Quarto book documenting an end-to-end airborne LiDAR workflow for forest inventory: raw point cloud to aboveground biomass, with validation against field measurements. Rendered at <https://seamusrobertmurphy.github.io/lidar-forestry/>.
 
 The working example is a 1 ha clip from USGS 3DEP tile `10SGH1587` over the Carr Hirz Delta Fires burn scar in Shasta County, California. Processing is in R with `lidR`, `ForestTools`, `sf`, and `terra`; dependencies are pinned via `renv`.
 
