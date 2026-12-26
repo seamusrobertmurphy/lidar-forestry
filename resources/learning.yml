@@ -42,7 +42,7 @@
   description: "Risk assessment toolkit for Jurisdictional REDD+ programs implementing VT0007 methodology. Features geospatial analysis scripts for identifying and mapping deforestation risk factors, including proximity to infrastructure, agricultural pressure zones, and historical forest loss patterns. Integrates multiple satellite data sources (Landsat, Sentinel-2, MODIS) with socioeconomic indicators to generate probabilistic risk surfaces supporting strategic intervention planning and monitoring system design for jurisdictional-scale forest conservation programs."
 
 - title: '<span style="color: rgb(96, 165, 250); font-weight: 600;">Verification:</span> VM0048 JREDD+ Methodology'
-  path: https://seamusrobertmurphy.quarto.pub/vm0048/
+  path: https://seamusrobertmurphy.github.io/VM0048/
   image: https://verra.org/wp-content/uploads/JNR-Logo-Tagline-Color.avif
   description: "Guide to Verra’s VM0048 consolidated methodology and VMD0055-compliant emissions reporting, including baseline calculation, jurisdictional deforestation risk mapping, and leakage analysis."
   date: 2025-01-04
